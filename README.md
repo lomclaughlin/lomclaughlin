@@ -9,6 +9,6 @@
 
 ### 🛠️ Tech Stack 
 
-**Languages:** C, C++, SQL
-**Frameworks & Libraries:** 
-**Tools & Platforms:** Git, VSCode
+- **Languages:** C, C++, SQL
+- **Frameworks & Libraries:** 
+- **Tools & Platforms:** Git, VSCode
